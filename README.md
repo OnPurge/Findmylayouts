@@ -5,7 +5,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install and no build step.
 
 ## Before you publish
 
-Add the concept film as `assets/video/TRACER_1080.mp4`. GitHub rejects files over 100 MB, so compress it first if needed. Until then, the player shows a short message.
+The concept film is included at `assets/video/tracer-concept-film.mp4`. It is under 25 MB, so GitHub's browser upload accepts it. Keep the `assets/video` folder and the file name when you upload.
 
 To change your links later, edit `js/config.js`. To update your resume, replace `assets/Yash-Goswami-Resume.pdf` and keep the same file name.
 
