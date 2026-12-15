@@ -27,13 +27,10 @@
   color: var(--ink);
 }
 
-/* Dark header and footer on this page */
+/* Dark header on this page */
 .site-nav--dark { --content: 1120px; background: #091320; border-bottom: 1px solid #a9a9a9; }
 .site-nav--dark .site-nav__links { color: #b1b1b1; }
 .site-nav--dark .site-nav__links a:hover, .site-nav--dark .site-nav__links a[aria-current] { color: #fff; }
-.site-footer--dark { --content: 1120px; background: #091320; border-top-color: #e6e4de; }
-.site-footer--dark p { color: #8a94a3; }
-.site-footer--dark ul { color: #f2f6fa; }
 
 /* Type --------------------------------------------------------------------- */
 .eyebrow { font-size: 13px; font-weight: 600; line-height: 16px; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); }
@@ -332,12 +329,17 @@
 
 /* Closing ------------------------------------------------------------------ */
 .closing .wrap { display: grid; justify-items: start; gap: 40px; }
-.closing .lead { color: #a9b8ca; }
-.btn--ghost { padding: 14px 24px; border-color: #a9b8ca; color: #f2f6fa; font-size: 18px; line-height: 30px; }
-.btn--ghost:hover { background: #f2f6fa; border-color: #f2f6fa; color: #091320; }
-.closing__foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; padding-top: 32px; border-top: 1px solid #1c2e46; color: #a9b8ca; font-size: 15px; line-height: 24px; }
-.closing__foot ul { display: flex; gap: 28px; font-size: 18px; font-weight: 600; line-height: 30px; color: var(--cyan); }
-.closing__foot a:hover { text-decoration: underline; }
+.btn--large { padding: 14px 24px; border-color: var(--teal); font-size: 18px; line-height: 30px; }
+.btn--large:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* Footer: same layout as Home, in the case study colours */
+.contact--dark { background: var(--navy-2); color: #f2f6fa; border-top: 1px solid var(--navy-line); }
+.contact--dark h2 em { color: var(--cyan); }
+.contact--dark .btn { border-color: #3a4d68; color: #f2f6fa; }
+.contact--dark .btn:hover { border-color: #f2f6fa; }
+.contact--dark .btn--primary { background: var(--cyan); color: var(--navy); }
+.contact--dark .btn--primary:hover { background: #7fe1f5; }
+.wordmark--dark { background: var(--navy); border-top-color: var(--navy-line); }
 
 /* Responsive · small laptop and tablet -------------------------------------- */
 @media (max-width: 1263px) {
@@ -445,5 +447,4 @@
   .steps li + li::before { content: "↓"; right: auto; left: 0; top: -38px; width: 100%; margin: 0; font-size: 24px; }
   .built-on ul { gap: 8px; }
   .quote { padding: 28px 24px; }
-  .closing__foot { flex-wrap: wrap; gap: 12px 24px; }
 }
